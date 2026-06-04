@@ -17,7 +17,7 @@
 
 I'm a **Data Analyst** with **4+ years of experience** transforming raw data into actionable insights that drive business decisions. I'm passionate about building dashboards, automating workflows, and uncovering the stories hidden inside data.
 
-Beyond data, I love sharing knowledge — you'll find me creating content on **YouTube**, writing on **Medium**, and connecting with the community on **Instagram**.
+
 
 - 🔭 Currently working as a **Data Analyst**, building impactful BI solutions
 - 💡 Believer in the power of clean data and clear visualizations
